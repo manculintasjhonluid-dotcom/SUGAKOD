@@ -445,7 +445,7 @@ select {
     display: grid;
     grid-template-columns: 1.7fr 0.8fr;
     gap: 20px;
-    align-items: stretch;
+    align-items: start;
 }
 
 .map-wrapper {
@@ -476,6 +476,8 @@ select {
     padding: 25px;
     box-shadow: var(--shadow);
     min-height: 250px;
+    max-height: 572px; /* same height as map + status bar; list scrolls inside */
+    overflow-y: auto;
 }
 
 .map-panel h3 {
@@ -757,6 +759,7 @@ select {
 
     .map-panel {
         min-height: auto;
+        max-height: 420px;
     }
 }
 
@@ -911,3 +914,18 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--chameleon);outline-
 .about-content > div:first-child .eyebrow { color: var(--gold); }
 .about-content > div:first-child h2 { color: #fff; }
 .about-content > div:first-child p { color: #E4EDE1; }
+
+/* ===== Crop cards with photos ===== */
+.crop-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; background: white; box-shadow: var(--shadow); transition: transform .25s ease, box-shadow .25s ease; }
+.crop-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(0, 48, 19, 0.16); }
+.crop-media { position: relative; height: 200px; background: linear-gradient(120deg, var(--deep-green), var(--chameleon)); overflow: hidden; }
+.crop-photo { position: absolute; inset: 0; overflow: hidden; }
+.crop-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,30,10,.55) 0%, rgba(0,30,10,0) 55%); pointer-events: none; }
+.crop-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.crop-card:hover .crop-media img { transform: scale(1.06); }
+.crop-media .crop-icon { position: absolute; left: 18px; bottom: -22px; z-index: 2; width: 52px; height: 52px; margin: 0; display: grid; place-items: center; font-size: 26px; background: white; border-radius: 50%; border: 3px solid var(--cta); box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+.crop-media { overflow: visible; }
+.crop-media img { border-radius: 0; }
+.crop-body { padding: 36px 22px 22px; flex: 1; background: var(--light); }
+.crop-body h3 { font-size: 22px; }
+@media (max-width: 650px) { .crop-media { height: 180px; } }

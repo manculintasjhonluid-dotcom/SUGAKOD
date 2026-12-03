@@ -304,6 +304,8 @@ const cropData = [
   {
     id: 1,
     name: "Corn",
+    image: "images/corp%20images/corn.jpg",
+    imageFocus: "50% 55%",
     icon: "🌽",
     description: "An important agricultural crop used for food, livestock feed, and other agricultural products.",
     plantingReminder: "Check the recommended variety, planting schedule, soil condition, and local weather before planting.",
@@ -313,6 +315,8 @@ const cropData = [
   {
     id: 2,
     name: "Cassava",
+    image: "images/corp%20images/cassava.jpg",
+    imageFocus: "50% 50%",
     icon: "🥔",
     description: "A root crop used for food, starch, animal feed, and various processed products.",
     plantingReminder: "Use healthy planting materials and prepare well-drained soil.",
@@ -322,6 +326,8 @@ const cropData = [
   {
     id: 3,
     name: "Rice",
+    image: "images/corp%20images/rice.jpg",
+    imageFocus: "55% 45%",
     icon: "🌾",
     description: "A major food crop and an important source of livelihood for many farming households.",
     plantingReminder: "Follow the recommended planting calendar and proper water and nutrient management practices.",
@@ -331,6 +337,8 @@ const cropData = [
   {
     id: 4,
     name: "Vegetables",
+    image: "images/corp%20images/vegetables.jpg",
+    imageFocus: "50% 50%",
     icon: "🥬",
     description: "A broad crop group that includes leafy vegetables, fruit vegetables, and other fresh produce.",
     plantingReminder: "Choose suitable varieties and consider the local climate, soil condition, and water availability.",

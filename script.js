@@ -59,10 +59,15 @@ document.addEventListener("DOMContentLoaded", () => {
   function renderCrops() {
     $("cropList").innerHTML = crops.map(c => `
       <article class="crop-card">
-        <div class="crop-icon">${safe(c.icon || "🌱")}</div>
-        <h3>${safe(c.name)}</h3><p>${safe(c.description)}</p>
-        ${[["Planting", c.plantingReminder], ["Harvesting", c.harvestReminder], ["Market", c.marketReminder]]
-          .map(([t, r]) => `<div class="crop-reminder"><strong>${t} reminder</strong><p>${safe(r)}</p></div>`).join("")}
+        <div class="crop-media">
+          ${c.image ? `<div class="crop-photo"><img src="${safe(c.image)}" alt="${safe(c.name)} in the field" loading="lazy" style="object-position:${safe(c.imageFocus || "center")}" onerror="this.remove()"></div>` : ""}
+          <span class="crop-icon">${safe(c.icon || "🌱")}</span>
+        </div>
+        <div class="crop-body">
+          <h3>${safe(c.name)}</h3><p>${safe(c.description)}</p>
+          ${[["Planting", c.plantingReminder], ["Harvesting", c.harvestReminder], ["Market", c.marketReminder]]
+            .map(([t, r]) => `<div class="crop-reminder"><strong>${t} reminder</strong><p>${safe(r)}</p></div>`).join("")}
+        </div>
       </article>`).join("");
   }
   function renderResources() {
