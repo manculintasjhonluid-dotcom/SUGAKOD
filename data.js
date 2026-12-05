@@ -16,6 +16,7 @@ const buyerData = [
   },
   {
     id: 2,
+    image: "images/buyers pic/POLCAS Agri Trade.jpg",
     lat: 8.356, lng: 124.813, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "POLCAS Agri Trade",
     address: "Damilag, Manolo Fortich, Bukidnon",
@@ -31,6 +32,7 @@ const buyerData = [
   },
   {
     id: 3,
+    image: "images/buyers pic/AGRI DE ORO VMB MARKETING.png",
     lat: 8.37, lng: 124.86, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "AGRI DE ORO VMB MARKETING",
     address: "Puerto area, Manolo Fortich, Bukidnon",
@@ -61,6 +63,7 @@ const buyerData = [
   },
   {
     id: 5,
+    image: "images/buyers pic/bio green.jpg",
     lat: 8.15, lng: 125.0, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "Bio Green Processing and Manufacturing, Inc.",
     address: "Bukidnon, Philippines",
@@ -89,6 +92,7 @@ const buyerData = [
   },
   {
     id: 7,
+    image: "images/buyers pic/sanmeguel.jpg",
     lat: 8.5, lng: 124.65, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "San Miguel Foods, Inc.",
     address: "Misamis Oriental, Philippines",
@@ -103,6 +107,7 @@ const buyerData = [
   },
   {
     id: 8,
+    image: "images/buyers pic/Daesang Philippines.jpg",
     lat: 8.5, lng: 124.65, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "Daesang Philippines, Corp.",
     address: "Misamis Oriental, Philippines",
@@ -117,6 +122,7 @@ const buyerData = [
   },
   {
     id: 9,
+    image: "images/buyers pic/Traders Market.jpg",
     lat: 8.356, lng: 124.813, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "Traders Market Site",
     address: "P-18, Menzi, Damilag, Manolo Fortich, 8703 Bukidnon, Philippines",
@@ -147,6 +153,7 @@ const buyerData = [
   },
   {
     id: 11,
+    image: "images/buyers pic/M's Fresh Hydro Picks.jpg",
     lat: 8.37, lng: 124.86, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "M's Fresh Hydro Picks",
     address: "N.R. Ver Street, Tankulan, Manolo Fortich, Bukidnon, Philippines",
@@ -162,6 +169,7 @@ const buyerData = [
   },
   {
     id: 12,
+    image: "images/buyers pic/anakciano.png",
     lat: 8.37, lng: 124.86, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "Anakciano Incorporated",
     address: "Manolo Fortich, Bukidnon, Philippines",

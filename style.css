@@ -28,7 +28,7 @@ html {
 body {
     font-family: Arial, Helvetica, sans-serif;
     color: var(--text);
-    background: #FFFFFF;
+    background: var(--paper);
     line-height: 1.6;
 }
 
@@ -281,7 +281,7 @@ select {
     border: 1px solid var(--border);
     border-radius: 7px;
     outline: none;
-    background: white;
+    background: var(--paper);
 }
 
 .filter-bar input:focus,
@@ -310,7 +310,7 @@ select {
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 22px;
-    background: white;
+    background: var(--paper);
     box-shadow: var(--shadow);
     display: flex;
     flex-direction: column;
@@ -451,7 +451,7 @@ select {
 .map-wrapper {
     position: relative;
     min-width: 0;
-    background: white;
+    background: var(--paper);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: var(--shadow);
@@ -465,13 +465,13 @@ select {
 
 .map-status {
     padding: 11px 15px;
-    background: white;
+    background: var(--paper);
     color: var(--muted);
     font-size: 12px;
 }
 
 .map-panel {
-    background: white;
+    background: var(--paper);
     border-radius: 12px;
     padding: 25px;
     box-shadow: var(--shadow);
@@ -570,7 +570,7 @@ select {
     width: 100%;
     min-width: 950px;
     border-collapse: collapse;
-    background: white;
+    background: var(--paper);
     font-size: 13px;
 }
 
@@ -630,7 +630,7 @@ select {
 }
 
 .crop-section {
-    background: white;
+    background: var(--paper);
 }
 
 .crop-grid {
@@ -662,7 +662,7 @@ select {
 }
 
 .crop-reminder {
-    background: white;
+    background: var(--paper);
     border-radius: 7px;
     padding: 13px;
     margin-top: 17px;
@@ -696,7 +696,7 @@ select {
 }
 
 .about-card {
-    background: white;
+    background: var(--paper);
     border-radius: 12px;
     padding: 30px;
     box-shadow: var(--shadow);
@@ -851,7 +851,7 @@ select {
 .buyer-actions .text-link{margin-top:0}
 .price-category.farmgate,.price-category.retail,.price-category.buyer-reported{display:inline-block}
 .resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.resource-card{border:1px solid var(--border);border-radius:12px;padding:22px;box-shadow:var(--shadow);background:#fff}
+.resource-card{border:1px solid var(--border);border-radius:12px;padding:22px;box-shadow:var(--shadow);background:var(--paper)}
 .resource-card h3{color:var(--dark);font-size:17px;margin-bottom:8px}
 .resource-card p{color:var(--muted);font-size:13px;margin-bottom:10px}
 .about-card .about-text{color:var(--muted);font-size:13px;margin:0 0 15px}
@@ -916,16 +916,94 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--chameleon);outline-
 .about-content > div:first-child p { color: #E4EDE1; }
 
 /* ===== Crop cards with photos ===== */
-.crop-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; background: white; box-shadow: var(--shadow); transition: transform .25s ease, box-shadow .25s ease; }
+.crop-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; background: var(--paper); box-shadow: var(--shadow); transition: transform .25s ease, box-shadow .25s ease; }
 .crop-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(0, 48, 19, 0.16); }
 .crop-media { position: relative; height: 200px; background: linear-gradient(120deg, var(--deep-green), var(--chameleon)); overflow: hidden; }
 .crop-photo { position: absolute; inset: 0; overflow: hidden; }
 .crop-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,30,10,.55) 0%, rgba(0,30,10,0) 55%); pointer-events: none; }
 .crop-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
 .crop-card:hover .crop-media img { transform: scale(1.06); }
-.crop-media .crop-icon { position: absolute; left: 18px; bottom: -22px; z-index: 2; width: 52px; height: 52px; margin: 0; display: grid; place-items: center; font-size: 26px; background: white; border-radius: 50%; border: 3px solid var(--cta); box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+.crop-media .crop-icon { position: absolute; left: 18px; bottom: -22px; z-index: 2; width: 52px; height: 52px; margin: 0; display: grid; place-items: center; font-size: 26px; background: var(--paper); border-radius: 50%; border: 3px solid var(--cta); box-shadow: 0 4px 12px rgba(0,0,0,.2); }
 .crop-media { overflow: visible; }
 .crop-media img { border-radius: 0; }
 .crop-body { padding: 36px 22px 22px; flex: 1; background: var(--light); }
 .crop-body h3 { font-size: 22px; }
 @media (max-width: 650px) { .crop-media { height: 180px; } }
+
+
+/* ===== Theme: cream / sand / green palette + fonts ===== */
+:root {
+    --cream: #FBF5DD;
+    --sand: #E7E1B1;
+    --green: #306D29;
+    --dark: #0D530E;
+    --deep-green: #0D530E;
+    --chameleon: #306D29;
+    --gold: #E7E1B1;
+    --light: #FBF5DD;
+    --paper: #FFFDF5;
+    --tint: #F4EFC8;
+    --text: #1E2A19;
+    --muted: #5B6045;
+    --border: #E7E1B1;
+    --cta: #E7E1B1;
+    --shadow: 0 8px 25px rgba(13, 83, 14, 0.10);
+    --font-body: 'Nunito Sans', 'Segoe UI', Roboto, Arial, sans-serif;
+    --font-head: 'Fraunces', Georgia, 'Times New Roman', serif;
+}
+body { font-family: var(--font-body); background: var(--cream); color: var(--text); }
+h1, h2, h3, .logo, .hero-links strong, .map-stat strong { font-family: var(--font-head); }
+h2 { letter-spacing: -0.01em; }
+.eyebrow { font-family: var(--font-body); }
+.hero h1 { font-weight: 700; letter-spacing: -0.02em; }
+.hero h1 span { color: var(--sand); }
+
+/* dark areas: warm light text instead of green-grey */
+.nav a { color: var(--cream); }
+.hero-text > p, .hero-card p, .about-content > div:first-child p { color: #F1EBC6; }
+.hero-links small { color: var(--sand); }
+.footer p, .footer span { color: var(--sand); }
+.footer { background: var(--dark); }
+.hero-bg {
+    background-image:
+        linear-gradient(90deg, rgba(6,45,8,.93) 0%, rgba(6,45,8,.68) 45%, rgba(6,45,8,.25) 100%),
+        linear-gradient(0deg, rgba(6,45,8,.88) 0%, rgba(6,45,8,0) 35%),
+        var(--hero-image),
+        linear-gradient(120deg, var(--dark), var(--green));
+}
+.about-section {
+    background-image:
+        linear-gradient(90deg, rgba(6,45,8,.94) 0%, rgba(6,45,8,.80) 55%, rgba(6,45,8,.58) 100%),
+        var(--hero-image),
+        linear-gradient(120deg, var(--dark), var(--green));
+}
+.btn-cta { background: var(--sand); color: var(--dark); }
+.btn-cta:hover { background: var(--cream); color: var(--dark); }
+.btn-primary { background: var(--green); color: var(--cream); }
+.btn-primary:hover { background: var(--dark); }
+
+/* section backgrounds */
+.map-section, .crop-section { background: var(--tint); }
+.section-heading h2 { color: var(--dark); }
+
+/* notices and badges */
+.notice, .price-warning { background: var(--tint); border-left-color: var(--green); }
+.status-badge.potential, .price-category.farmgate { background: #D9E8D2; color: var(--dark); }
+.status-badge.regional, .price-category.buyer-reported { background: var(--sand); color: #5A5114; }
+.price-category.retail { background: #EDE8CC; color: #4A4F3A; }
+
+/* crop cards */
+.crop-card { background: var(--paper); border-color: var(--border); }
+.crop-body { background: var(--cream); }
+.crop-reminder { background: var(--paper); }
+.crop-media .crop-icon { border-color: var(--sand); }
+
+/* ===== Buyer cards: photo variant (cards without a photo stay plain) ===== */
+.buyer-card { overflow: hidden; }
+.buyer-photo { position: relative; height: 170px; margin: -22px -22px 18px; background: linear-gradient(135deg, var(--tint), var(--sand)); overflow: hidden; display: grid; place-items: center; }
+.buyer-photo img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; transition: transform .5s ease; }
+.buyer-card:hover .buyer-photo img { transform: scale(1.05); }
+.buyer-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(6,45,8,.35) 0%, rgba(6,45,8,0) 45%); pointer-events: none; }
+.buyer-photo-fallback { font-size: 44px; opacity: .8; }
+.buyer-photo .status-badge { position: absolute; top: 12px; right: 12px; z-index: 2; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.buyer-card.has-photo:hover { box-shadow: 0 14px 32px rgba(13, 83, 14, 0.16); }

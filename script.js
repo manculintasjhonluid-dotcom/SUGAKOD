@@ -24,11 +24,15 @@ document.addEventListener("DOMContentLoaded", () => {
       (s === "all" || b.status === s) &&
       [b.name, b.address, b.locationType, b.notes, b.phone, ...products(b)].join(" ").toLowerCase().includes(q));
     $("buyerList").innerHTML = list.length ? list.map(b => `
-      <article class="buyer-card">
-        <div class="buyer-card-top">
+      <article class="buyer-card${b.image ? " has-photo" : ""}">
+        ${b.image ? `<div class="buyer-photo">
+          <span class="buyer-photo-fallback">${isRegional(b) ? "🏭" : "🏪"}</span>
+          <img src="${safe(encodeURI(b.image))}" alt="${safe(b.name)}" loading="lazy" style="object-fit:${safe(b.imageFit || "cover")}" onerror="this.remove()">
+          <span class="status-badge ${isRegional(b) ? "regional" : "potential"}">${safe(b.status)}</span>
+        </div>` : `<div class="buyer-card-top">
           <span class="buyer-icon">${isRegional(b) ? "🏭" : "🏪"}</span>
           <span class="status-badge ${isRegional(b) ? "regional" : "potential"}">${safe(b.status)}</span>
-        </div>
+        </div>`}
         <h3>${safe(b.name)}</h3>
         <p class="buyer-location">📍 ${safe(b.address)}<br>📞 ${b.phone ? safe(b.phone) : "No public number listed"}</p>
         <div class="buyer-products">${products(b).map(p => `<span>${safe(p)}</span>`).join("")}</div>
@@ -134,7 +138,7 @@ document.addEventListener("DOMContentLoaded", () => {
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
     mapped.forEach(b => {
-      const line = L.polyline([], { color: "#003013", weight: 1.5, dashArray: "3 4", opacity: 0.7 }).addTo(map);
+      const line = L.polyline([], { color: "#0D530E", weight: 1.5, dashArray: "3 4", opacity: 0.7 }).addTo(map);
       const marker = L.marker([b.lat, b.lng], { title: b.name, riseOnHover: true,
         icon: L.divIcon({ className: "", iconSize: [30, 30], html: `<span class="map-pin ${isRegional(b) ? "regional" : "local"}">${b.id}</span>` })
       }).addTo(map).bindTooltip(safe(b.name) + " (approximate area)", { direction: "top", offset: [0, -14] })
