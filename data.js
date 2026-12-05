@@ -78,6 +78,7 @@ const buyerData = [
   },
   {
     id: 6,
+    image: "images/buyers pic/Philagro.jpg",
     lat: 8.15, lng: 125.0, coordsVerified: false, // approximate area; set coordsVerified: true only after confirming the exact spot
     name: "Phil Agro Industrial Corporation",
     address: "Bukidnon, Philippines",
