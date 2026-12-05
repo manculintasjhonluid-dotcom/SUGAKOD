@@ -138,7 +138,7 @@ document.addEventListener("DOMContentLoaded", () => {
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
     mapped.forEach(b => {
-      const line = L.polyline([], { color: "#0D530E", weight: 1.5, dashArray: "3 4", opacity: 0.7 }).addTo(map);
+      const line = L.polyline([], { color: "#255F38", weight: 1.5, dashArray: "3 4", opacity: 0.7 }).addTo(map);
       const marker = L.marker([b.lat, b.lng], { title: b.name, riseOnHover: true,
         icon: L.divIcon({ className: "", iconSize: [30, 30], html: `<span class="map-pin ${isRegional(b) ? "regional" : "local"}">${b.id}</span>` })
       }).addTo(map).bindTooltip(safe(b.name) + " (approximate area)", { direction: "top", offset: [0, -14] })
