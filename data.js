@@ -116,10 +116,10 @@ const buyerData = [
     status: "Regional lead",
     locationType: "Regional food processing company",
     phone: "",
-    locationAccuracy: "Province-level location; exact receiving facility needs confirmation",
+    locationAccuracy: "Province-level marker; DA Region 10 reports its starch plant is in Tagoloan, Misamis Oriental. Exact receiving facility needs confirmation",
     sourceName: "Department of Agriculture Region 10",
-    sourceUrl: "https://cagayandeoro.da.gov.ph/index.php/da-engages-r-10-cassava-buyers-to-address-pricing-concerns/",
-    notes: "Identified by DA Region 10 among potential cassava buyer leads. Confirm current purchasing activity, crop specifications, supplier eligibility, and delivery requirements."
+    sourceUrl: "https://cagayandeoro.da.gov.ph/index.php/da-10-presents-cassava-clustering-plan-to-strengthen-market-networks/",
+    notes: "As of September 18, 2026, Daesang told DA Region 10 it needs about 500 metric tons of fresh cassava per day at a buying price of ₱5.20 per kilogram, subject to quality deductions, for its starch plant in Tagoloan, Misamis Oriental. It has agreements with farmer clusters in Misamis Oriental and Bukidnon. Confirm current requirements, supplier eligibility, delivery schedule, and deductions directly with the company."
   },
   {
     id: 9,
@@ -190,122 +190,86 @@ const priceData = [
   {
     id: 1,
     commodity: "Palay (Dry)",
-    price: "₱19.98",
+    price: "₱25.37",
     unit: "kg",
     priceType: "Farmgate",
     location: "Bukidnon",
-    date: "September 2026",
-    source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Reported farmgate price. Use as a reference only; actual prices may vary by municipality, variety, moisture content, and grain quality."
+    date: "October 2026",
+    source: "Philippine Statistics Authority (PSA), as reported by BusinessWorld",
+    sourceUrl: "https://psa.gov.ph/farmgate-prices-palay",
+    notes: "Reported farmgate price for Bukidnon, up from ₱19.98 in September 2026. Use as a reference only; actual prices vary by municipality, variety, moisture content, and grain quality."
   },
   {
     id: 2,
     commodity: "Palay (Dry)",
-    price: "₱21.64",
+    price: "₱21.27",
     unit: "kg",
     priceType: "Farmgate",
-    location: "Northern Mindanao",
-    date: "September 2026",
+    location: "Philippines (national average)",
+    date: "October 2026",
     source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Regional farmgate reference. This is not necessarily the price offered by buyers in Manolo Fortich."
+    sourceUrl: "https://psa.gov.ph/farmgate-prices-palay",
+    notes: "National average farmgate price, shown for comparison with Bukidnon. It is not a buyer offer in Manolo Fortich."
   },
   {
     id: 3,
     commodity: "Fresh Cassava",
-    price: "₱3.00–₱3.50",
+    price: "₱5.20",
     unit: "kg",
     priceType: "Buyer-reported",
-    location: "Northern Mindanao",
-    date: "September 17, 2026",
+    location: "Misamis Oriental and Bukidnon (Daesang starch plant, Tagoloan)",
+    date: "September 18, 2026",
     source: "Department of Agriculture Region 10",
-    sourceUrl: "https://cagayandeoro.da.gov.ph/index.php/da-engages-r-10-cassava-buyers-to-address-pricing-concerns/",
-    notes: "Buyer-reported price information discussed during a DA Region 10 meeting. Confirm the current offer, variety, quality standards, delivery costs, and deductions directly with the buyer."
+    sourceUrl: "https://cagayandeoro.da.gov.ph/index.php/da-10-presents-cassava-clustering-plan-to-strengthen-market-networks/",
+    notes: "Buying price stated by Daesang Philippines at a DA Region 10 meeting, subject to deductions based on quality. An earlier DA meeting on September 17 reported buyer prices of ₱3.00–₱3.50 per kg. Confirm the current offer, variety, quality standards, delivery costs, and deductions directly with the buyer."
   },
   {
     id: 4,
     commodity: "Rice (Special)",
-    price: "₱65.90",
+    price: "₱64.30",
     unit: "kg",
     priceType: "Retail",
-    location: "Northern Mindanao",
-    date: "September 2026",
-    source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Retail reference price. This is not a farmgate price or a direct buyer offer to farmers."
+    location: "Philippines (national average)",
+    date: "November 1–5, 2026",
+    source: "Philippine Statistics Authority (PSA) Price Situationer",
+    sourceUrl: "https://psa.gov.ph/statistics/price-situationer/selected-agri-commodities",
+    notes: "National retail reference price (first phase of November 2026). This is not a farmgate price or a direct buyer offer to farmers."
   },
   {
     id: 5,
     commodity: "Rice (Well-Milled)",
-    price: "₱57.27",
+    price: "₱56.03",
     unit: "kg",
     priceType: "Retail",
-    location: "Northern Mindanao",
-    date: "September 2026",
-    source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Retail reference price. Actual prices vary by store, location, and rice classification."
+    location: "Philippines (national average)",
+    date: "November 1–5, 2026",
+    source: "Philippine Statistics Authority (PSA) Price Situationer",
+    sourceUrl: "https://psa.gov.ph/statistics/price-situationer/selected-agri-commodities",
+    notes: "National retail reference price. Actual prices vary by store, location, and rice classification."
   },
   {
     id: 6,
     commodity: "Rice (Regular-Milled)",
-    price: "₱51.52",
+    price: "₱49.73",
     unit: "kg",
     priceType: "Retail",
-    location: "Northern Mindanao",
-    date: "September 2026",
-    source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Retail reference price. Do not interpret this as the price farmers receive for palay."
+    location: "Philippines (national average)",
+    date: "November 1–5, 2026",
+    source: "Philippine Statistics Authority (PSA) Price Situationer",
+    sourceUrl: "https://psa.gov.ph/statistics/price-situationer/selected-agri-commodities",
+    notes: "National retail reference price. Do not interpret this as the price farmers receive for palay."
   },
   {
     id: 7,
-    commodity: "Tomato",
-    price: "₱111.64",
-    unit: "kg",
-    priceType: "Retail",
-    location: "Northern Mindanao",
-    date: "September 2026",
-    source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Regional retail reference price. Actual market prices may change depending on supply, quality, and location."
-  },
-  {
-    id: 8,
-    commodity: "Eggplant",
-    price: "₱89.00",
-    unit: "kg",
-    priceType: "Retail",
-    location: "Northern Mindanao",
-    date: "September 2026",
-    source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Regional retail reference price, not a confirmed farmgate or wholesale buying price."
-  },
-  {
-    id: 9,
-    commodity: "Native Pechay",
-    price: "₱107.25",
-    unit: "kg",
-    priceType: "Retail",
-    location: "Northern Mindanao",
-    date: "September 2026",
-    source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Regional retail reference price. Prices offered to farmers may be different."
-  },
-  {
-    id: 10,
     commodity: "Carrot",
-    price: "₱103.20",
+    price: "₱149.52",
     unit: "kg",
     priceType: "Retail",
-    location: "Northern Mindanao",
-    date: "September 2026",
-    source: "Philippine Statistics Authority (PSA)",
-    sourceUrl: "https://psa.gov.ph/",
-    notes: "Regional retail reference price. Actual prices depend on grade, quality, and market conditions."
+    location: "Philippines (national average)",
+    date: "November 1–5, 2026",
+    source: "Philippine Statistics Authority (PSA) Price Situationer",
+    sourceUrl: "https://psa.gov.ph/statistics/price-situationer/selected-agri-commodities",
+    notes: "National retail reference price, not a farmgate or wholesale buying price. Vegetable prices change quickly with supply and quality."
   }
 ];
 
